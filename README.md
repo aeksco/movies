@@ -10,6 +10,12 @@
 - Quiz Show (11/08/2026)
 - Resident Evil (11/11/2026)
 - Primetime (11/11/2026)
+- Wild Horse Nine (11/12/2026)
+- Dune - Part 1 (11/13/2026)
+- Dune - Part 2 (11/13/2026)
+- Dune - Part 1 (11/16/2026)
+- The Odyssey (11/18/2026)
+- Nirvana: The Band - The Show - The Movie (11/23/2026)
 
 ### October 2026
 - Primetime (10/01/2026)
