@@ -19,6 +19,7 @@
 - Dune - Part 1 (11/16/2026)
 - The Odyssey (11/18/2026)
 - Nirvana: The Band - The Show - The Movie (11/23/2026)
+- Vice (11/25/2026)
 - Quiz Show (11/27/2026)
 - Saved! (11/28/2026)
 
