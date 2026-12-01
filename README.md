@@ -4,6 +4,9 @@
 
 ---
 
+### December 2026
+- The Ides of March (12/01/2026)
+
 ### November 2026
 - The Only Living Pickpocket in New York (11/01/2026)
 - Casino Royale (11/03/2026)
@@ -16,6 +19,8 @@
 - Dune - Part 1 (11/16/2026)
 - The Odyssey (11/18/2026)
 - Nirvana: The Band - The Show - The Movie (11/23/2026)
+- Quiz Show (11/27/2026)
+- Saved! (11/28/2026)
 
 ### October 2026
 - Primetime (10/01/2026)
