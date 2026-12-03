@@ -6,6 +6,9 @@
 
 ### December 2026
 - The Ides of March (12/01/2026)
+- Batman Begins (12/01/2026)
+- The Dark Knight (12/02/2026)
+- Inside (12/03/2026)
 
 ### November 2026
 - The Only Living Pickpocket in New York (11/01/2026)
