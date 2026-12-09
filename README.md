@@ -11,6 +11,7 @@
 - Inside (12/03/2026)
 - The Social Reckoning (12/05/2026)
 - Lincoln (12/09/2026)
+- Marty Supreme (12/09/2026)
 
 ### November 2026
 - The Only Living Pickpocket in New York (11/01/2026) (T)
