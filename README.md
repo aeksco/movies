@@ -15,6 +15,7 @@
 - Digger (12/09/2026)
 - You Can See Everything (12/10/2026)
 - Digger (12/11/2026)
+- Digger (12/14/2026)
 
 ### November 2026
 - The Only Living Pickpocket in New York (11/01/2026) (T)
